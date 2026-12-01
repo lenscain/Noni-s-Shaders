@@ -1,0 +1,95 @@
+# Noni's Shaders - Etiquetas y descripciones en espanol
+
+# ---- Pantallas ----
+screen.Shadows=Sombras
+screen.Lighting=Iluminacion
+screen.Atmosphere=Atmosfera y Niebla
+screen.Water=Agua
+screen.Waving=Movimiento / Viento
+screen.PostProcess=Post-Procesado
+screen.ColorGrade=Correccion de Color
+
+# ---- Perfiles ----
+profile.POTATO=Patata
+profile.LOW=Bajo
+profile.MEDIUM=Medio
+profile.HIGH=Alto
+
+# ---- Calidad ----
+option.QUALITY=Preajuste de Calidad
+option.QUALITY.comment=Escala global de calidad. Controla las muestras PCF de sombras y los pases de bloom. Mas alto = mas bonito pero mas pesado.
+value.QUALITY.0=Patata
+value.QUALITY.1=Bajo
+value.QUALITY.2=Medio
+value.QUALITY.3=Alto
+
+# ---- Sombras ----
+option.SHADOWS=Sombras
+option.SHADOWS.comment=Sombras direccionales del sol y la luna.
+option.SHADOW_RESOLUTION=Resolucion de Sombras
+option.SHADOW_RESOLUTION.comment=Tamano del mapa de sombras. Mayor = mas nitidas, mas VRAM/GPU.
+option.SHADOW_DISTANCE=Distancia de Sombras
+option.SHADOW_DISTANCE.comment=Distancia (en bloques) hasta la que se dibujan las sombras.
+option.SHADOW_DISTORTION=Distorsion de Sombras
+option.SHADOW_DISTORTION.comment=Concentra el detalle de las sombras cerca del jugador.
+option.SHADOW_SOFTNESS=Suavidad de Sombras
+option.SHADOW_SOFTNESS.comment=Radio de desenfoque PCF. 0 = sombras duras, mayor = penumbra suave.
+option.SHADOW_BIAS=Sesgo de Sombras
+option.SHADOW_BIAS.comment=Compensacion de profundidad contra el acne de sombras. Sube si ves rayas, baja si las sombras se separan.
+
+# ---- Iluminacion ----
+option.SUN_INTENSITY=Intensidad del Sol
+option.SKY_AMBIENT=Luz Ambiental del Cielo
+option.SKY_AMBIENT.comment=Brillo del relleno suave del cielo en las sombras.
+option.BLOCKLIGHT_INTENSITY=Intensidad Luz de Bloques
+option.BLOCKLIGHT_TEMPERATURE=Calidez Luz de Bloques
+option.BLOCKLIGHT_TEMPERATURE.comment=0 = antorchas blancas, 1 = antorchas naranjas calidas.
+option.MINIMUM_LIGHT=Luz Minima
+option.MINIMUM_LIGHT.comment=Pequeno minimo de luz para que las cuevas no sean negras puras.
+
+# ---- Atmosfera ----
+option.FOG=Niebla de Distancia
+option.FOG_DENSITY=Densidad de Niebla
+option.SKY_SATURATION=Saturacion del Cielo
+
+# ---- Agua ----
+option.WATER_WAVES=Olas del Agua
+option.WATER_WAVE_HEIGHT=Altura de las Olas
+option.WATER_NORMALS=Normales del Agua
+option.WATER_NORMALS.comment=Normales de ondas procedurales en la superficie del agua.
+option.WATER_FRESNEL=Reflejos del Agua
+option.WATER_FRESNEL.comment=Reflejo del cielo por fresnel (barato, sin SSR).
+option.WATER_OPACITY=Opacidad del Agua
+option.WATER_FOG_DENSITY=Niebla Submarina
+
+# ---- Movimiento ----
+option.WAVING_PLANTS=Plantas en Movimiento
+option.WAVING_LEAVES=Hojas en Movimiento
+option.WAVING_STRENGTH=Fuerza del Movimiento
+option.WAVING_SPEED=Velocidad del Movimiento
+
+# ---- Post ----
+option.BLOOM=Bloom (Resplandor)
+option.BLOOM_STRENGTH=Fuerza del Bloom
+option.AUTO_EXPOSURE=Exposicion Automatica
+option.AUTO_EXPOSURE.comment=Adaptacion del ojo segun el brillo de la escena.
+option.EXPOSURE=Exposicion
+option.EXPOSURE_SPEED=Velocidad de Exposicion
+option.EXPOSURE_MIN=Exposicion Minima
+option.EXPOSURE_MAX=Exposicion Maxima
+option.TONEMAP=Mapeo Tonal
+option.TONEMAP.comment=Operador HDR a LDR.
+value.TONEMAP.0=Reinhard
+value.TONEMAP.1=ACES
+value.TONEMAP.2=Lottes
+option.VIGNETTE=Vineta
+option.VIGNETTE_STRENGTH=Fuerza de la Vineta
+option.DITHERING=Tramado
+option.DITHERING.comment=Elimina el bandeado de color en los degradados suaves.
+
+# ---- Correccion de color ----
+option.CONTRAST=Contraste
+option.SATURATION=Saturacion
+option.VIBRANCE=Vibrancia
+option.WHITE_BALANCE=Balance de Blancos
+option.WHITE_BALANCE.comment=Negativo = mas frio, positivo = mas calido.

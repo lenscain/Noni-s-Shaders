@@ -1,0 +1,95 @@
+# Noni's Shaders - English option labels & tooltips
+
+# ---- Screens ----
+screen.Shadows=Shadows
+screen.Lighting=Lighting
+screen.Atmosphere=Atmosphere & Fog
+screen.Water=Water
+screen.Waving=Waving / Wind
+screen.PostProcess=Post-Processing
+screen.ColorGrade=Color Grading
+
+# ---- Profiles ----
+profile.POTATO=Potato
+profile.LOW=Low
+profile.MEDIUM=Medium
+profile.HIGH=High
+
+# ---- Quality ----
+option.QUALITY=Quality Preset
+option.QUALITY.comment=Master quality scaler. Drives PCF shadow samples and bloom passes. Higher = prettier but heavier.
+value.QUALITY.0=Potato
+value.QUALITY.1=Low
+value.QUALITY.2=Medium
+value.QUALITY.3=High
+
+# ---- Shadows ----
+option.SHADOWS=Shadows
+option.SHADOWS.comment=Directional sun/moon shadow mapping.
+option.SHADOW_RESOLUTION=Shadow Resolution
+option.SHADOW_RESOLUTION.comment=Shadow map size. Bigger = crisper shadows, more VRAM/GPU.
+option.SHADOW_DISTANCE=Shadow Distance
+option.SHADOW_DISTANCE.comment=How far shadows are rendered, in blocks.
+option.SHADOW_DISTORTION=Shadow Distortion
+option.SHADOW_DISTORTION.comment=Concentrates shadow detail near the player. Higher = sharper nearby shadows.
+option.SHADOW_SOFTNESS=Shadow Softness
+option.SHADOW_SOFTNESS.comment=PCF blur radius. 0 = hard shadows, higher = softer penumbra.
+option.SHADOW_BIAS=Shadow Bias
+option.SHADOW_BIAS.comment=Depth offset to fight shadow acne. Raise if you see striping, lower if shadows detach.
+
+# ---- Lighting ----
+option.SUN_INTENSITY=Sun Intensity
+option.SKY_AMBIENT=Sky Ambient
+option.SKY_AMBIENT.comment=Brightness of the soft sky fill light in shadows.
+option.BLOCKLIGHT_INTENSITY=Block Light Intensity
+option.BLOCKLIGHT_TEMPERATURE=Block Light Warmth
+option.BLOCKLIGHT_TEMPERATURE.comment=0 = white torches, 1 = warm orange torches.
+option.MINIMUM_LIGHT=Minimum Light
+option.MINIMUM_LIGHT.comment=Tiny ambient floor so deep caves are not pure black.
+
+# ---- Atmosphere ----
+option.FOG=Distance Fog
+option.FOG_DENSITY=Fog Density
+option.SKY_SATURATION=Sky Saturation
+
+# ---- Water ----
+option.WATER_WAVES=Water Waves
+option.WATER_WAVE_HEIGHT=Wave Height
+option.WATER_NORMALS=Water Normals
+option.WATER_NORMALS.comment=Procedural ripple normals on the water surface.
+option.WATER_FRESNEL=Water Reflections
+option.WATER_FRESNEL.comment=Fresnel sky reflection on water (cheap, no SSR).
+option.WATER_OPACITY=Water Opacity
+option.WATER_FOG_DENSITY=Underwater Fog
+
+# ---- Waving ----
+option.WAVING_PLANTS=Waving Plants
+option.WAVING_LEAVES=Waving Leaves
+option.WAVING_STRENGTH=Waving Strength
+option.WAVING_SPEED=Waving Speed
+
+# ---- Post ----
+option.BLOOM=Bloom
+option.BLOOM_STRENGTH=Bloom Strength
+option.AUTO_EXPOSURE=Auto Exposure
+option.AUTO_EXPOSURE.comment=Adaptive eye exposure based on scene brightness.
+option.EXPOSURE=Exposure
+option.EXPOSURE_SPEED=Exposure Speed
+option.EXPOSURE_MIN=Exposure Min
+option.EXPOSURE_MAX=Exposure Max
+option.TONEMAP=Tonemap
+option.TONEMAP.comment=HDR-to-LDR operator.
+value.TONEMAP.0=Reinhard
+value.TONEMAP.1=ACES
+value.TONEMAP.2=Lottes
+option.VIGNETTE=Vignette
+option.VIGNETTE_STRENGTH=Vignette Strength
+option.DITHERING=Dithering
+option.DITHERING.comment=Breaks up color banding on smooth gradients.
+
+# ---- Color grading ----
+option.CONTRAST=Contrast
+option.SATURATION=Saturation
+option.VIBRANCE=Vibrance
+option.WHITE_BALANCE=White Balance
+option.WHITE_BALANCE.comment=Negative = cooler, positive = warmer.

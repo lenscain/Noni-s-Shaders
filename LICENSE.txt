@@ -1,0 +1,34 @@
+Noni's Shaders
+Copyright (c) 2026 Noni (lenscain) <brayanjsy@gmail.com>
+All Rights Reserved.
+
+You are permitted to:
+  - Download and use this shaderpack for personal, non-commercial play.
+  - Record and share screenshots/videos that feature the shaderpack, provided
+    you credit "Noni's Shaders by Noni" and, where possible, link to
+    the official Modrinth page.
+
+You may NOT, without prior written permission from the copyright holder:
+  - Redistribute, re-upload or mirror this shaderpack (modified or unmodified)
+    on any other website, launcher, modpack or platform.
+  - Sell, sublicense, or include this shaderpack (in whole or in part) in any
+    paid product or bundle.
+  - Claim authorship of this shaderpack or any substantial part of its code.
+
+Derivative works (edits, forks, ports) require prior written permission and must
+retain this copyright notice and clearly credit the original author.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+----------------------------------------------------------------------
+NOTE FOR THE AUTHOR (Noni / lenscain): this is an "All Rights Reserved" license that
+lets you publish on Modrinth and earn Creator Rewards while keeping full control.
+If you would rather allow open redistribution, you can replace this file with a
+permissive license such as MIT, or a copyleft one such as LGPL-3.0. Pick whatever
+matches the "License" field you set on your Modrinth project.
+----------------------------------------------------------------------
